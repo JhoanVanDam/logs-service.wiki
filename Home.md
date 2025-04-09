@@ -7,3 +7,7 @@ The following shows a view of the system in action:
 
 
 ![imagen](https://github.com/user-attachments/assets/0866c5ce-e9e3-4e30-9b50-bbd457850971)
+
+
+![imagen](https://github.com/user-attachments/assets/422052fd-f575-498b-ba3e-afb4db036320)
+
